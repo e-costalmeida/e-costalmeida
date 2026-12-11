@@ -3,12 +3,8 @@
 </p>
 <!-- <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=F7C529&center=true&width=435&lines=Welcome+to+my+GitHub!" alt="Typing SVG" /></a> -->
 
-<p align="center">
+<p align="left">
   <img width="600" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExOW5kYW9randmaHNkMng4OXF4cmpqNjBwY3NhM2tqbTEybW55ZDNmNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/j4k8DOFYOnUenLrIWM/giphy.gif">
-</p>
-
-<p>
-<img align="left" src="assets/profile_pic.jpg" width="300" /> 
 
 ```
 e-costalmeida@github
