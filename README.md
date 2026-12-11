@@ -7,4 +7,13 @@
   <img width="600" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExOW5kYW9randmaHNkMng4OXF4cmpqNjBwY3NhM2tqbTEybW55ZDNmNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/j4k8DOFYOnUenLrIWM/giphy.gif">
 </p>
 
-I'm Ellen Costa-Almeida and I am a Ph.D. in Astronomy.
+<p>
+<img align="left" src="assets/profile_pic.jpg" width="300" /> 
+
+```
+e-costalmeida@github
+-------------------------
+📜 Ph.D, M.Sc. and B.Sc. in Astronomy
+💫 Languages: Python, SQL, R, LaTeX
+```
+</p>
