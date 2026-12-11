@@ -1,5 +1,5 @@
 <p align="center">
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Welcome+to+my+page!)](https://git.io/typing-svg)
+  Welcome to my GitHub!
 </p>
 
 <p align="center">
