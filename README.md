@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=F7C529width=435&lines=Welcome+to+my+GitHub!" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=583BF7width=435&lines=Welcome+to+my+GitHub!" alt="Typing SVG" /></a>
 </p>
 <!-- <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=F7C529&center=true&width=435&lines=Welcome+to+my+GitHub!" alt="Typing SVG" /></a> -->
 
